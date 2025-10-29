@@ -1,0 +1,33 @@
+{
+    "triggerBase": [" whenever (you, a player, an opponent) {playerAction}", "whenever (this, a, another) {permanent} {permanentAction}", "whenever (this, a) creature {creatureAction}",
+     "at the beggining of (your, each, each opponents) (upkeep, end step, first precombat main phase, combat)", "whenever a {player} discrads a card", "whenever this creature deals combat damage to a player"],
+
+    "player": ["you", "a player", "an opponent "],
+    "playerAction": ["casts a spell (from their hand, from exile, from anywhere other than their hand)", "activates an ability", "gets a counter"],
+
+    "permanent": ["creature","enchantement","artifact","land","planeswalker"],
+    "permanentAction": ["enters", "leaves the battefield", "enters from a graveyard", "becomes tapped ", "untaps"],
+    "creatureAction": ["attacks", "blocks", "dies","enters", "leaves the battefield", "enters from a graveyard", "becomes tapped ", "untaps","leaves the battlefield without dying"],
+
+    "sType": ["creature", "planeswalker", "artifact", "enchantment", "battle", "instant", "sorcery", "arcane"],
+    "pModifier": ["monocolored", "nonland", "non artifact", "artifact", "nonblack", "colorless", "non frog"],
+    "cTarget": ["activated or triggered ability", "spell" , "{sType} spell"],
+    "searchTarget": ["a {pModifier} {permanent} card", "a {sType} card"],
+
+    "effectBase": ["(destroy, exile) target {pModifier} {permanent}", "(destroy, exile) target {permanent}",
+    "destroy target player", "counter target {cTarget}", "double your life total",
+    "you lose the game", "you may search your library for {searchTarget}, put it into your hand, then shuffle", "you may search your library for a {permanent} card, put it onto the battlefield, then shuffle",
+    "you may search your library for up to {numberW} {permanent} cards, put them onto the battlefield, then shuffle","you may cast a spell from your hand without paying its mana cost",
+    "draw {numberW} cards", "target player mills {numberW} cards","target creature gains (+0/+{number}, +{number}/+0, +{number}/+{number}) until end of turn",
+    "each (opponent, player) loses (1, {number}) (life, life and you gain that much life)"],
+
+    "keywords": ["vigilace", "hexproof","shroud","haste","prowess","affinity for artifacts","affinity for birds",
+    "deathtouch","infect","lifelink","convoke","trample","protection from everything","changeling", "offspring - {costs}", "ward - {costs}", "evoke - ({costs}, {costs},{costs})",
+    "flash", "anihilator {number}", "madness {costs}", "morph {costs}"],
+
+    "numberW": ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"],
+    "number": ["1","2","3","4","5","6","7","8","9","10"],
+
+    "costs": ["[1]", "[2]", "[3]", "[4]","[{number}]", "discard (a card, {numberW} cards)",
+    "sacrifice (a creature, {numberW} creatures)", "pay {numberW} life", "[w]", "[u]", "[b]","[r]","[g]", "forage"]
+}
